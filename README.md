@@ -1,6 +1,7 @@
 # Query Service
 
 [![CI/CD Pipeline](https://github.com/tsrsilva/query-service/actions/workflows/remote.yaml/badge.svg)](https://github.com/tsrsilva/query-service/actions)
+[![DOI](https://zenodo.org/badge/github/1231908987.svg)](https://doi.org/10.5281/zenodo.24712579)
 
 Query Service is a small RDF processing pipeline that runs a configured set of SPARQL queries to generate CSV outputs as validation.
 
